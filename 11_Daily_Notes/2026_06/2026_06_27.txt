@@ -1,0 +1,114 @@
+# 📅 Day 0 - 27 June 2026
+
+## Mission
+Project 10–15 LPA 🚀
+
+---
+
+## Long-Term Goal
+
+Become a Data Engineer and secure a 10–15 LPA job in a Tier-2 (or better) product/technology company by preparing consistently over the next 6 months.
+
+---
+
+## Why am I doing this?
+
+✔ Better career growth
+
+✔ Financial independence
+
+✔ Support my future family
+
+✔ Better work-life balance
+
+✔ Strong technical skills
+
+✔ Confidence in interviews
+
+---
+
+## My Current Profile
+
+Name: Manepalli Yuva Sravani
+
+Experience:
+10 Months at Cognizant
+(Plus 3–4 Month Internship)
+
+Current Designation:
+Programmer Analyst Trainee
+
+Target Domain:
+Data Engineering
+
+Current CTC:
+4 LPA
+
+Target CTC:
+10–15 LPA
+
+---
+
+## Skills To Master
+
+Python
+
+SQL
+
+DSA
+
+Backend
+
+AWS
+
+Data Engineering
+
+AI
+
+Communication
+
+Interview Skills
+
+---
+
+## Today's Goals
+
+☐ Create folder structure - done
+
+☐ Install VS Code 
+
+☐ Install Python
+
+☐ Install Git
+
+☐ Install PostgreSQL
+
+☐ Create GitHub Repository
+
+☐ Create README.md - done 
+
+---
+
+## What I Learned Today
+
+(To be filled at the end of the day)
+
+---
+
+## Challenges
+
+(To be filled)
+
+---
+
+## Tomorrow's Goal
+
+Python Basics
+
+---
+
+## Quote
+
+"Consistency beats intensity."
+
+One day at a time.

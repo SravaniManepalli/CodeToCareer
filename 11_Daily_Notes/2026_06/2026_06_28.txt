@@ -1,0 +1,766 @@
+# Day 1
+
+## Topics Learned
+- Variables
+- Data Types
+- Input
+- Output
+- Operators
+
+## Programs Written
+- Variables
+- Data Types
+- Input & Output
+- Operators
+- My Profile
+
+## What I Understood
+
+--use snake case to write variable names - instead of "Target_Salary" use "target_salary".
+--input() return integer data type.
+
+## Time Studied
+
+90 min
+
+## Tomorrow
+
+Python Conditional Statements
+
+##Notes
+
+===============================
+      PYTHON FUNDAMENTALS NOTES
+===============================
+
+-------------------------------------------------
+1. VARIABLES
+-------------------------------------------------
+
+Definition:
+A variable is a name used to store data (a value) in memory.
+
+Think of it as:
+Variable Name → Box Label
+Value         → Data stored inside the box
+
+Example:
+name = "Sravani"
+age = 21
+salary = 50000
+
+Creating Variables:
+x = 10
+name = "Python"
+price = 99.99
+
+Display Variable:
+print(x)
+
+Output:
+10
+
+=================================
+VARIABLE NAMING RULES (IMPORTANT)
+=================================
+
+1. Must start with a letter or underscore (_)
+
+Correct:
+name = "Ram"
+_age = 20
+
+Wrong:
+1name = "Ram"
+
+---------------------------------
+
+2. Cannot start with a number
+
+Correct:
+age1 = 20
+
+Wrong:
+1age = 20
+
+---------------------------------
+
+3. Can contain:
+• Letters (A-Z, a-z)
+• Numbers (0-9)
+• Underscore (_)
+
+Examples:
+student_name
+marks2025
+roll_no
+
+---------------------------------
+
+4. Spaces are NOT allowed
+
+Correct:
+student_name
+
+Wrong:
+student name
+
+---------------------------------
+
+5. Special characters are NOT allowed
+
+Wrong:
+student@name
+salary$
+marks%
+
+Only underscore (_) is allowed.
+
+---------------------------------
+
+6. Python keywords cannot be used
+
+Wrong:
+if = 10
+class = "ABC"
+for = 20
+
+---------------------------------
+
+7. Python is Case Sensitive
+
+age = 20
+Age = 30
+AGE = 40
+
+All are different variables.
+
+---------------------------------
+
+Good Variable Names:
+student_name
+total_marks
+average
+salary
+
+Bad Variable Names:
+a
+x
+abc123xyz
+
+=================================
+ASSIGNMENT
+=================================
+
+Assignment Operator (=)
+
+Syntax:
+variable = value
+
+Example:
+x = 100
+
+---------------------------------
+
+Multiple Assignment
+
+a, b, c = 10, 20, 30
+
+---------------------------------
+
+Same Value Assignment
+
+x = y = z = 100
+
+---------------------------------
+
+Reassignment
+
+x = 10
+x = 50
+
+Latest value replaces the old value.
+
+---------------------------------
+
+Swapping Variables
+
+a = 5
+b = 10
+
+a, b = b, a
+
+Output:
+a = 10
+b = 5
+
+=================================
+INTERVIEW QUESTIONS
+=================================
+
+✔ What is a variable?
+✔ Why do we use variables?
+✔ Difference between = and ==?
+✔ Can variable names start with numbers?
+✔ Is Python case-sensitive?
+
+====================================================
+2. DATA TYPES
+====================================================
+
+Definition:
+A data type specifies what kind of value a variable stores.
+
+Built-in Data Types
+
+int        -> Integer
+float      -> Decimal Number
+complex    -> Complex Number
+str        -> String/Text
+bool       -> Boolean
+list       -> Ordered, Mutable Collection
+tuple      -> Ordered, Immutable Collection
+set        -> Unique Collection
+dict       -> Key-Value Pair
+NoneType   -> No Value
+
+---------------------------------
+
+1. Integer (int)
+
+Stores whole numbers.
+
+Example:
+age = 21
+
+---------------------------------
+
+2. Float
+
+Stores decimal numbers.
+
+Example:
+price = 199.99
+
+---------------------------------
+
+3. Complex
+
+Example:
+x = 3 + 4j
+
+---------------------------------
+
+4. String (str)
+
+Stores text.
+
+Example:
+name = "Sravani"
+
+Strings can use:
+" "
+' '
+
+---------------------------------
+
+5. Boolean (bool)
+
+Only two values:
+
+True
+False
+
+Example:
+is_student = True
+
+---------------------------------
+
+6. List
+
+Characteristics:
+• Ordered
+• Mutable (Can Change)
+• Allows Duplicates
+
+Example:
+fruits = ["Apple", "Banana", "Mango"]
+
+Add item:
+fruits.append("Orange")
+
+---------------------------------
+
+7. Tuple
+
+Characteristics:
+• Ordered
+• Immutable (Cannot Change)
+
+Example:
+numbers = (10, 20, 30)
+
+---------------------------------
+
+8. Set
+
+Characteristics:
+• Unordered
+• No Duplicate Values
+
+Example:
+colors = {"Red", "Blue", "Green"}
+
+---------------------------------
+
+9. Dictionary
+
+Stores Key-Value Pairs.
+
+Example:
+
+student = {
+    "name": "Sravani",
+    "age": 21,
+    "marks": 95
+}
+
+Access value:
+student["name"]
+
+---------------------------------
+
+10. NoneType
+
+Represents no value.
+
+Example:
+x = None
+
+=================================
+CHECKING DATA TYPE
+=================================
+
+type(variable)
+
+Example:
+type(10)
+type(3.14)
+type("Python")
+
+=================================
+TYPE CONVERSION
+=================================
+
+int("10")
+float("10")
+str(100)
+
+=================================
+MUTABLE vs IMMUTABLE (IMPORTANT)
+=================================
+
+Mutable (Can Change)
+--------------------
+• List
+• Dictionary
+• Set
+
+Immutable (Cannot Change)
+--------------------------
+• int
+• float
+• complex
+• str
+• tuple
+• bool
+
+=================================
+INTERVIEW QUESTIONS
+=================================
+
+✔ Difference between List and Tuple
+✔ Difference between List and Set
+✔ Mutable vs Immutable
+✔ What is Dictionary?
+✔ What is None?
+
+====================================================
+3. INPUT & OUTPUT
+====================================================
+
+OUTPUT
+
+Use:
+print()
+
+Example:
+print("Hello World")
+
+---------------------------------
+
+Printing Variables
+
+name = "Sravani"
+print(name)
+
+---------------------------------
+
+Printing Multiple Values
+
+print(name, age)
+
+=================================
+INPUT
+=================================
+
+Use:
+input()
+
+Example:
+name = input("Enter Name: ")
+
+---------------------------------
+
+IMPORTANT
+
+input() ALWAYS returns a STRING.
+
+Example:
+age = input()
+
+type(age)
+
+Output:
+<class 'str'>
+
+---------------------------------
+
+Integer Input
+
+age = int(input("Enter Age: "))
+
+---------------------------------
+
+Float Input
+
+price = float(input())
+
+---------------------------------
+
+Multiple Inputs
+
+name, age = input().split()
+
+---------------------------------
+
+Multiple Integer Inputs
+
+a, b = map(int, input().split())
+
+Example Input:
+10 20
+
+=================================
+FORMATTED OUTPUT
+=================================
+
+Using f-string (Recommended)
+
+name = "Sravani"
+
+print(f"My name is {name}")
+
+---------------------------------
+
+Using format()
+
+print("Hello {}".format(name))
+
+---------------------------------
+
+Using end
+
+print("Hello", end=" ")
+print("Python")
+
+Output:
+Hello Python
+
+---------------------------------
+
+Using sep
+
+print("A", "B", "C", sep="-")
+
+Output:
+A-B-C
+
+=================================
+PROGRAM
+=================================
+
+Addition of Two Numbers
+
+a = int(input())
+b = int(input())
+
+sum = a + b
+
+print(sum)
+
+=================================
+INTERVIEW QUESTIONS
+=================================
+
+✔ Difference between input() and print()
+✔ Why does input() return string?
+✔ How to take integer input?
+✔ How to take multiple inputs?
+✔ What are sep and end?
+
+====================================================
+4. OPERATORS
+====================================================
+
+Definition:
+An operator is a symbol that performs an operation on operands.
+
+Example:
+
+a = 10
+b = 5
+
+print(a + b)
+
+=================================
+TYPES OF OPERATORS
+=================================
+
+1. Arithmetic Operators
+2. Assignment Operators
+3. Comparison Operators
+4. Logical Operators
+5. Bitwise Operators
+6. Membership Operators
+7. Identity Operators
+
+=================================
+1. ARITHMETIC OPERATORS
+=================================
+
++   Addition
+-   Subtraction
+*   Multiplication
+/   Division
+//  Floor Division
+%   Modulus (Remainder)
+**  Exponent (Power)
+
+Example:
+
+a = 10
+b = 3
+
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a//b)
+print(a%b)
+print(a**b)
+
+=================================
+2. ASSIGNMENT OPERATORS
+=================================
+
+=    Assign
++=   Add and Assign
+-=   Subtract and Assign
+*=   Multiply and Assign
+/=   Divide and Assign
+//=  Floor Divide and Assign
+%=   Modulus and Assign
+**=  Power and Assign
+
+Example:
+
+x = 10
+x += 5
+
+Output:
+15
+
+=================================
+3. COMPARISON OPERATORS
+=================================
+
+==   Equal To
+!=   Not Equal To
+>    Greater Than
+<    Less Than
+>=   Greater Than or Equal To
+<=   Less Than or Equal To
+
+Example:
+
+a = 10
+b = 20
+
+print(a == b)
+print(a < b)
+print(a > b)
+
+=================================
+4. LOGICAL OPERATORS
+=================================
+
+and  -> Both conditions must be True
+or   -> At least one condition True
+not  -> Reverses the result
+
+Example:
+
+print(10 < 20 and 20 > 15)
+print(10 > 20 or 20 > 15)
+print(not(10 > 20))
+
+=================================
+5. BITWISE OPERATORS
+=================================
+
+&
+|
+^
+~
+<<
+>>
+
+Example:
+
+5 & 3
+5 | 3
+
+=================================
+6. MEMBERSHIP OPERATORS
+=================================
+
+in
+not in
+
+Example:
+
+fruits = ["Apple", "Banana"]
+
+print("Apple" in fruits)
+print("Orange" not in fruits)
+
+=================================
+7. IDENTITY OPERATORS
+=================================
+
+is
+is not
+
+Example:
+
+a = [1,2]
+b = a
+c = [1,2]
+
+print(a is b)
+print(a is c)
+print(a == c)
+
+Output:
+True
+False
+True
+
+Remember:
+
+==  → Compares values
+is  → Compares object identity (memory location)
+
+=================================
+OPERATOR PRECEDENCE (IMPORTANT)
+=================================
+
+Highest to Lowest
+
+()
+**
+*, /, //, %
++, -
+==, !=, >, <, >=, <=
+not
+and
+or
+
+Example:
+
+10 + 5 * 2
+
+Output:
+20
+
+====================================================
+MOST IMPORTANT INTERVIEW QUESTIONS
+====================================================
+
+VARIABLES
+---------
+✔ What is a variable?
+✔ Variable naming rules.
+✔ Difference between = and ==.
+✔ Can variables start with numbers?
+✔ Is Python case-sensitive?
+
+DATA TYPES
+----------
+✔ What are Python data types?
+✔ Difference between List and Tuple.
+✔ Difference between List and Set.
+✔ Mutable vs Immutable.
+✔ What is Dictionary?
+✔ What is None?
+
+INPUT & OUTPUT
+--------------
+✔ Difference between input() and print().
+✔ Why does input() always return a string?
+✔ How do you convert input to int or float?
+✔ What are sep and end?
+✔ How do you take multiple inputs?
+
+OPERATORS
+---------
+✔ Types of operators.
+✔ Difference between / and //.
+✔ Difference between = and ==.
+✔ Difference between == and is.
+✔ What does % operator do?
+✔ Explain operator precedence.
+
+====================================================
+1-MINUTE PYTHON REVISION
+====================================================
+
+• Variable → Stores data.
+• Assignment → =
+• Data Types → int, float, complex, str, bool, list, tuple, set, dict, None
+• Mutable → list, dict, set
+• Immutable → int, float, complex, str, tuple, bool
+• Input → input() (Always returns str)
+• Output → print()
+• Type Checking → type()
+• Type Conversion → int(), float(), str()
+• Arithmetic Operators → + - * / // % **
+• Comparison Operators → == != > < >= <=
+• Logical Operators → and, or, not
+• Membership Operators → in, not in
+• Identity Operators → is, is not
+• == compares VALUES.
+• is compares OBJECT IDENTITY (memory location).
+
+====================================================

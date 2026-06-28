@@ -75,15 +75,15 @@ Interview Skills
 
 ☐ Create folder structure - done
 
-☐ Install VS Code 
+☐ Install VS Code - my coding workspace - done
 
-☐ Install Python
+☐ Install Python - primary programming language - done
 
-☐ Install Git
+☐ Install Git - code history tracker - save versions of code and go back if something breaks - done
+ 
+☐ Install PostgreSQL - in week 3
 
-☐ Install PostgreSQL
-
-☐ Create GitHub Repository
+☐ Create GitHub Repository - done
 
 ☐ Create README.md - done 
 

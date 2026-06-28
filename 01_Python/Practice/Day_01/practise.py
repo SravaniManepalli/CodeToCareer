@@ -1,0 +1,8 @@
+n1, n2= map(int, input().split())
+print("Addition:", n1+n2)
+print("Subraction:", n1-n2)
+print("Multiplication:", n1*n2)
+print("Division:", n1/n2)
+print("Floor_Division:", n1//n2)
+print("Modulus:", n1%n2)
+print("Exponent:", n1**n2)

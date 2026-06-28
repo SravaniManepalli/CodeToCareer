@@ -1,0 +1,7 @@
+name = input("Enter name:")
+age = int(input("Enter age:"))
+company = input("Enter company:")
+print("================= MY PROFILE ===================")
+print("Name:", name)
+print("Age:", age)
+print("Company:", company)

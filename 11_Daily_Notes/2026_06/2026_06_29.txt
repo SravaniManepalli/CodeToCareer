@@ -1,0 +1,554 @@
+# Day 2
+
+## Topics Learned
+- if
+- if-else
+- if-elif-else
+- Nested if
+- short hand if
+- short hand if-else ternary operator
+- place holder (pass)
+- truthy and falsy values
+
+## Programs Written
+- elibility to vote
+- positive, negative, zero
+- grade card
+- hardcode login credentials
+## What I Learned Today
+- conditional or decision making statements
+## Mistakes I Made
+- assignment operator(=) and relational operator is different(==)
+## Time Studied
+60 min
+## Tomorrow
+Loops
+
+#Notes
+
+====================================================
+            CONDITIONAL STATEMENTS IN PYTHON
+====================================================
+
+Definition:
+Conditional statements are used to make decisions in a program.
+They execute different blocks of code based on whether a condition is True or False.
+
+Real-Life Example:
+If it is raining → Take an umbrella.
+Else → Do not take an umbrella.
+
+====================================================
+WHY DO WE USE CONDITIONAL STATEMENTS?
+====================================================
+
+• To make decisions.
+• To execute code based on conditions.
+• To control the flow of a program.
+
+====================================================
+TYPES OF CONDITIONAL STATEMENTS
+====================================================
+
+1. if
+2. if-else
+3. if-elif-else
+4. Nested if
+5. Short-hand if
+6. Short-hand if-else (Ternary Operator)
+
+====================================================
+1. IF STATEMENT
+====================================================
+
+Syntax:
+
+if condition:
+    statements
+
+• Executes only if the condition is True.
+• If the condition is False, nothing happens.
+
+Example:
+
+age = 20
+
+if age >= 18:
+    print("Eligible to Vote")
+
+Output:
+Eligible to Vote
+
+------------------------------------
+
+Example:
+
+num = 10
+
+if num > 0:
+    print("Positive Number")
+
+Output:
+Positive Number
+
+====================================================
+2. IF-ELSE STATEMENT
+====================================================
+
+Syntax:
+
+if condition:
+    statements
+else:
+    statements
+
+• If the condition is True → if block executes.
+• If the condition is False → else block executes.
+
+Example:
+
+age = 16
+
+if age >= 18:
+    print("Eligible")
+else:
+    print("Not Eligible")
+
+Output:
+Not Eligible
+
+------------------------------------
+
+Example:
+
+num = 5
+
+if num % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+Output:
+Odd
+
+====================================================
+3. IF-ELIF-ELSE STATEMENT
+====================================================
+
+Used when there are multiple conditions.
+
+Syntax:
+
+if condition1:
+    statements
+
+elif condition2:
+    statements
+
+elif condition3:
+    statements
+
+else:
+    statements
+
+• Python checks conditions one by one.
+• As soon as one condition is True, remaining conditions are skipped.
+• If none are True, else block executes.
+
+Example:
+
+marks = 82
+
+if marks >= 90:
+    print("Grade A+")
+
+elif marks >= 75:
+    print("Grade A")
+
+elif marks >= 60:
+    print("Grade B")
+
+elif marks >= 40:
+    print("Grade C")
+
+else:
+    print("Fail")
+
+Output:
+Grade A
+
+====================================================
+4. NESTED IF
+====================================================
+
+An if statement inside another if statement.
+
+Syntax:
+
+if condition1:
+
+    if condition2:
+        statements
+
+Example:
+
+age = 20
+citizen = True
+
+if age >= 18:
+
+    if citizen:
+        print("Eligible to Vote")
+
+Output:
+Eligible to Vote
+
+====================================================
+5. SHORT-HAND IF
+====================================================
+
+Used for a single statement.
+
+Syntax:
+
+if condition: statement
+
+Example:
+
+age = 20
+
+if age >= 18: print("Eligible")
+
+Output:
+Eligible
+
+====================================================
+6. SHORT-HAND IF-ELSE (TERNARY OPERATOR)
+====================================================
+
+Syntax:
+
+value_if_true if condition else value_if_false
+
+Example:
+
+age = 20
+
+print("Adult") if age >= 18 else print("Minor")
+
+Output:
+Adult
+
+------------------------------------
+
+Store result in a variable
+
+num = 10
+
+result = "Even" if num % 2 == 0 else "Odd"
+
+print(result)
+
+Output:
+Even
+
+====================================================
+INDENTATION (VERY IMPORTANT)
+====================================================
+
+Python uses indentation (spaces) instead of braces {}.
+
+Correct:
+
+age = 20
+
+if age >= 18:
+    print("Adult")
+
+Wrong:
+
+if age >= 18:
+print("Adult")
+
+Output:
+IndentationError
+
+NOTE:
+PEP 8 recommends using 4 spaces for indentation.
+
+====================================================
+COMPARISON OPERATORS USED IN CONDITIONS
+====================================================
+
+==   Equal To
+!=   Not Equal To
+>    Greater Than
+<    Less Than
+>=   Greater Than or Equal To
+<=   Less Than or Equal To
+
+Example:
+
+a = 10
+b = 20
+
+print(a == b)
+print(a < b)
+
+Output:
+False
+True
+
+====================================================
+LOGICAL OPERATORS IN CONDITIONS
+====================================================
+
+and  -> Both conditions must be True
+or   -> At least one condition must be True
+not  -> Reverses the result
+
+Example:
+
+age = 20
+citizen = True
+
+if age >= 18 and citizen:
+    print("Eligible")
+
+Output:
+Eligible
+
+------------------------------------
+
+Example:
+
+marks = 30
+
+if marks < 35 or marks == 35:
+    print("Need Improvement")
+
+Output:
+Need Improvement
+
+------------------------------------
+
+Example:
+
+logged_in = False
+
+if not logged_in:
+    print("Please Login")
+
+Output:
+Please Login
+
+====================================================
+PASS STATEMENT
+====================================================
+
+Used as a placeholder when no code is written.
+
+Example:
+
+age = 20
+
+if age >= 18:
+    pass
+
+print("Program Continues")
+
+Output:
+Program Continues
+
+====================================================
+TRUTHY AND FALSY VALUES
+====================================================
+
+Falsy Values:
+False
+None
+0
+0.0
+''
+""
+[]
+()
+{}
+set()
+
+Everything else is considered Truthy.
+
+Example:
+
+name = ""
+
+if name:
+    print("Name Entered")
+else:
+    print("Name is Empty")
+
+Output:
+Name is Empty
+
+====================================================
+EXAMPLES
+====================================================
+
+1. Positive or Negative
+
+num = int(input("Enter Number: "))
+
+if num > 0:
+    print("Positive")
+elif num < 0:
+    print("Negative")
+else:
+    print("Zero")
+
+------------------------------------
+
+2. Even or Odd
+
+num = int(input("Enter Number: "))
+
+if num % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+------------------------------------
+
+3. Largest of Two Numbers
+
+a = int(input())
+b = int(input())
+
+if a > b:
+    print(a)
+else:
+    print(b)
+
+------------------------------------
+
+4. Largest of Three Numbers
+
+a = int(input())
+b = int(input())
+c = int(input())
+
+if a >= b and a >= c:
+    print(a)
+
+elif b >= a and b >= c:
+    print(b)
+
+else:
+    print(c)
+
+------------------------------------
+
+5. Leap Year
+
+year = int(input())
+
+if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+    print("Leap Year")
+else:
+    print("Not Leap Year")
+
+====================================================
+COMMON MISTAKES
+====================================================
+
+❌ Forgetting colon (:)
+
+Wrong:
+if age > 18
+
+Correct:
+if age > 18:
+
+------------------------------------
+
+❌ Wrong indentation
+
+Wrong:
+
+if age > 18:
+print("Adult")
+
+Correct:
+
+if age > 18:
+    print("Adult")
+
+------------------------------------
+
+❌ Using = instead of ==
+
+Wrong:
+
+if age = 18:
+
+Correct:
+
+if age == 18:
+
+====================================================
+INTERVIEW QUESTIONS
+====================================================
+
+✔ What is a conditional statement?
+
+✔ Why do we use conditional statements?
+
+✔ What are the different conditional statements in Python?
+
+✔ Difference between if and if-else.
+
+✔ Difference between if-else and if-elif-else.
+
+✔ What is Nested if?
+
+✔ What is the ternary operator?
+
+✔ What is the pass statement?
+
+✔ What is indentation?
+
+✔ Difference between = and ==.
+
+✔ What are Truthy and Falsy values?
+
+✔ Can an if statement exist without else?
+Answer: Yes.
+
+✔ Can else exist without if?
+Answer: No.
+
+====================================================
+1-MINUTE REVISION
+====================================================
+
+• Conditional statements are used for decision making.
+• Types:
+  - if
+  - if-else
+  - if-elif-else
+  - Nested if
+  - Short-hand if
+  - Ternary Operator
+• Python uses indentation instead of {}.
+• Colon (:) is mandatory after if, elif, else.
+• if executes only when condition is True.
+• else executes when all previous conditions are False.
+• elif is used to check multiple conditions.
+• pass is a placeholder statement.
+• Truthy values → Non-empty, non-zero values.
+• Falsy values → False, None, 0, "", [], {}, (), set().
+• Use == for comparison and = for assignment.
+• Logical Operators:
+  and → Both True
+  or  → Any one True
+  not → Reverse the result.
+====================================================
